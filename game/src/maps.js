@@ -1,0 +1,95 @@
+// maps.js — the three-map Ember Banner campaign: a river ford, a thornwood
+// ambush and the ashen keep. Terrain glyphs are defined in config.js.
+// Deployment lists name every unit; the player squad carries its HP forward.
+
+export const PLAYER_SQUAD = [
+  { cls: 'knight', name: 'Bram' },
+  { cls: 'archer', name: 'Sella' },
+  { cls: 'mage',   name: 'Ivo' },
+  { cls: 'cleric', name: 'Maren' },
+  { cls: 'rider',  name: 'Tamsin' },
+];
+
+export const MAPS = [
+  {
+    id: 'ember-ford',
+    title: 'Map 1 · Ember Ford',
+    objective: 'Rout the raiders at the ford',
+    intro: 'Raiders hold the far bank. Cross the bridge, use the forest cover, and rout them all.',
+    rows: [
+      '....ff....f.',
+      '.f...~~..h..',
+      '..h..~~.ff..',
+      '....f~~.....',
+      '.rr.====.rrF',
+      '..f.~~..f...',
+      '.h..~~...h..',
+      '....~~.ff.f.',
+      '..f.~~......',
+    ],
+    playerStart: [ {x:1,y:3}, {x:0,y:5}, {x:1,y:6}, {x:0,y:4}, {x:2,y:4} ],
+    enemies: [
+      { cls: 'brute',      name: 'Ghor',  x: 8,  y: 3 },
+      { cls: 'skirmisher', name: 'Vex',   x: 9,  y: 1 },
+      { cls: 'brute',      name: 'Mogg',  x: 8,  y: 6 },
+      { cls: 'hexer',      name: 'Sister Ash', x: 10, y: 4 },
+      { cls: 'warg',       name: 'Rusk',  x: 9,  y: 7 },
+      { cls: 'skirmisher', name: 'Pell',  x: 10, y: 6 },
+    ],
+  },
+  {
+    id: 'thornwood',
+    title: 'Map 2 · Thornwood Ambush',
+    objective: 'Survive the ambush — rout every attacker',
+    intro: 'The thornwood road is a trap. Archers on the hills, wargs in the trees: keep Maren close and hold the forts.',
+    rows: [
+      'ff..h....ff.',
+      'f.F..rr..h.f',
+      '..ff.rr.ff..',
+      '.h..frrf..h.',
+      '....frrf.F..',
+      '.ff..rr..ff.',
+      '..h.frrf.h..',
+      'f...frrf...f',
+      '.ff..rr..ff.',
+    ],
+    playerStart: [ {x:5,y:7}, {x:4,y:8}, {x:6,y:8}, {x:5,y:8}, {x:7,y:7} ],
+    enemies: [
+      { cls: 'skirmisher', name: 'Vex',   x: 4,  y: 1 },
+      { cls: 'skirmisher', name: 'Pell',  x: 9,  y: 1 },
+      { cls: 'warg',       name: 'Rusk',  x: 1,  y: 3 },
+      { cls: 'warg',       name: 'Fen',   x: 10, y: 4 },
+      { cls: 'brute',      name: 'Ghor',  x: 6,  y: 2 },
+      { cls: 'hexer',      name: 'Sister Ash', x: 5, y: 1 },
+    ],
+  },
+  {
+    id: 'ashen-keep',
+    title: 'Map 3 · The Ashen Keep',
+    objective: 'Defeat Warlord Karvath',
+    intro: 'Karvath waits behind his gate with his guard around him. Break the line, splash the cluster, and bring the banner down.',
+    rows: [
+      'wwwwwwggwwww',
+      'w....F..F..w',
+      'w.ff......fw',
+      'wwwwwggwwwww',
+      '..f..rr..f..',
+      '.h...rr...h.',
+      '....frrf....',
+      '.F...rr...F.',
+      '....frrf....',
+    ],
+    playerStart: [ {x:5,y:7}, {x:4,y:8}, {x:7,y:8}, {x:6,y:8}, {x:8,y:7} ],
+    enemies: [
+      { cls: 'warlord',    name: 'Karvath', x: 6,  y: 1 },
+      { cls: 'brute',      name: 'Ghor',    x: 4,  y: 1 },
+      { cls: 'brute',      name: 'Mogg',    x: 8,  y: 1 },
+      { cls: 'hexer',      name: 'Sister Ash', x: 5, y: 2 },
+      { cls: 'skirmisher', name: 'Vex',     x: 9,  y: 2 },
+      { cls: 'warg',       name: 'Rusk',    x: 2,  y: 5 },
+      { cls: 'warg',       name: 'Fen',     x: 10, y: 5 },
+      { cls: 'skirmisher', name: 'Pell',    x: 5,  y: 4 },
+    ],
+    bossObjective: true,
+  },
+];

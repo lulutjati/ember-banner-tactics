@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Banner Tactics — a turn-based tactics campaign</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand"><span id="brand-mark">⚑</span><div><h1>EMBER BANNER</h1><p>turn-based tactics</p></div></div>
+    <div id="turn-order-wrap">
+      <div id="turn-order-label">TURN ORDER</div>
+      <div id="turn-order" aria-label="Turn order"></div>
+    </div>
+    <div id="phase-box">
+      <div id="phase-banner">PLAYER PHASE</div>
+      <div id="turn-counter">Map 1 · Turn 1</div>
+    </div>
+  </header>
+  <main id="layout">
+    <section id="board-wrap">
+      <canvas id="board" width="864" height="648"></canvas>
+      <div id="objective-bar"><span id="objective-icon">◎</span><span id="objective-text">Rout the enemy force</span><span id="enemy-count"></span></div>
+      <div id="overlay"></div>
+    </section>
+    <aside id="sidebar">
+      <section id="unit-card" class="panel"></section>
+      <section id="forecast" class="panel hidden"></section>
+      <section id="actions" class="panel"></section>
+      <section id="log-panel" class="panel">
+        <h2>BATTLE LOG</h2>
+        <div id="battle-log"></div>
+      </section>
+      <section id="help-panel" class="panel">
+        <h2>CONTROLS</h2>
+        <p><b>Click</b> unit → blue tiles move, red tiles strike.<br>
+        <b>Arrows/WASD</b> cursor · <b>Enter</b> confirm · <b>Tab</b> next unit<br>
+        <b>D</b> enemy danger zone · <b>E</b> end turn · <b>M</b> mute · <b>H</b> help</p>
+        <p class="terrain-key"><span class="sw forest"></span>Forest +2 DEF, +20 avoid
+        <span class="sw hill"></span>Hill +1 DEF, archer +1 range<br>
+        <span class="sw fort"></span>Fort +3 DEF, heals 4
+        <span class="sw water"></span>Water impassable</p>
+      </section>
+    </aside>
+  </main>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
